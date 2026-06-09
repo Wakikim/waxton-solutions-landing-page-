@@ -1,29 +1,40 @@
-# Node modules and dependencies
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# OS files
+# Operating System Files
 .DS_Store
 Thumbs.db
-
-# IDE files
-.vscode/
-.idea/
 *.swp
 *.swo
 *~
 
-# Build output
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Node.js (if using build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Build and Distribution
 dist/
 build/
+*.min.js
+*.min.css
 
-# Environment files
+# Environment Variables
 .env
 .env.local
 .env.*.local
 
-# Misc
+# Logs
+logs/
 *.log
-.cache/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
